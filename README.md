@@ -67,7 +67,7 @@ Feel free to explore my repositories to see my progress!
 
 I'm always interested in connecting with developers, learning from the community, and exploring opportunities in software development.
 
-- 📧 Email: vemulamounika540@gmail.com
+- 📧 Email: vemulamounika.dev@gmail.com
 - 🐙 GitHub: [mounikadev-26](https://github.com/mounikadev-26)
 
 ---
